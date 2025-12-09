@@ -1,0 +1,20 @@
+{
+  "name": "roomonline App",
+  "short_name": "roomonline",
+  "start_url": "https://glidapps1.github.io/1.room-online/", 
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
